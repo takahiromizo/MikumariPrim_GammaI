@@ -1,0 +1,3 @@
+[submodule "hdl/utility-src"]
+	path = hdl/utility-src
+	url = https://github.com/RyotaroHonda/utility-src.git
